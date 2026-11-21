@@ -30,7 +30,7 @@ These tiers are a practical guide to resume strength, not a formal code-quality 
 | --- | --- | --- |
 | 1 | [ModelBench](https://github.com/damnsunnyy/ModelBench) | Local-first tabular ML workflow with leakage-safe preprocessing, model comparisons, cross-validation, and portable reports · Python, scikit-learn, JavaScript |
 | 2 | [Apply Desk](https://github.com/damnsunnyy/ApplyDesk) | Role discovery, résumé preparation, and application tracking with account-scoped data and optional email signals · JavaScript, Supabase, Gmail API |
-| 3 | [Stanford Dog Breed Recognition](https://github.com/damnsunnyy/stanford-dog-breed-recognition) | 120-class ResNet-18 study with saved checkpoint, research paper, and official test-split results: 66.08% top-1 accuracy and 64.92% macro F1 · Python, PyTorch |
+| 3 | [Stanford Dog Breed Recognition](https://github.com/damnsunnyy/stanford-dog-breed-recognition) | 120-class EfficientNet-B0 study with saved checkpoint, research paper, and official test-split results: 82.26% top-1 accuracy and 81.22% macro F1 · Python, PyTorch |
 | 4 | [SANA / Echo](https://github.com/damnsunnyy/Echo) | Local voice-assistant prototype connecting speech recognition, Ollama actions, FastAPI/WebSocket events, and a React/Electron dashboard · Python, JavaScript |
 
 </details>
