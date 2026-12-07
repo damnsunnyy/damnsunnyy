@@ -11,7 +11,7 @@
 
 MCA candidate in Pune building full-stack applications, applied machine learning, developer tools, and iOS prototypes. I bring two months of client-focused web design experience and enjoy taking ideas from a clear problem to a working, documented project.
 
-**[Portfolio](https://damnsunnyy.github.io/Portfolio/)** · **[Resume](https://damnsunnyy.github.io/Portfolio/assets/Shubham-Meghani-Resume-2026.pdf)**
+**[Portfolio](https://damnsunnyy.github.io/Portfolio/)** · **[Resume](https://damnsunnyy.github.io/Portfolio/assets/Shubham-Meghani-Resume-2026.pdf)** · **[2026 commit register](https://damnsunnyy.github.io/Portfolio/assets/commit-register-2026.xlsx)**
 
 ### Jump around
 
@@ -30,10 +30,16 @@ These tiers are a practical guide to resume strength, not a formal code-quality 
 | --- | --- | --- |
 | 1 | [ModelBench](https://github.com/damnsunnyy/ModelBench) | Local-first tabular ML workflow with leakage-safe preprocessing, model comparisons, cross-validation, and portable reports · Python, scikit-learn, JavaScript |
 | 2 | [Apply Desk](https://github.com/damnsunnyy/ApplyDesk) | Role discovery, résumé preparation, and application tracking with account-scoped data and optional email signals · JavaScript, Supabase, Gmail API |
-| 3 | [Stanford Dog Breed Recognition](https://github.com/damnsunnyy/stanford-dog-breed-recognition) | 120-class EfficientNet-B0 study with saved checkpoint, research paper, and official test-split results: 82.26% top-1 accuracy and 81.22% macro F1 · Python, PyTorch |
+| 3 | [Stanford Dog Breed Recognition](https://github.com/damnsunnyy/stanford-dog-breed-recognition) | 120-class EfficientNet-B0 study with saved checkpoint, research paper, official test-split results (82.26% top-1 accuracy, 81.22% macro F1), and a single-image top-k prediction CLI · Python, PyTorch |
 | 4 | [SANA / Echo](https://github.com/damnsunnyy/Echo) | Local voice-assistant prototype connecting speech recognition, Ollama actions, FastAPI/WebSocket events, and a React/Electron dashboard · Python, JavaScript |
 
 </details>
+
+### Recent project update
+
+The Stanford Dogs repository now includes [`predict_stanford_dog.py`](https://github.com/damnsunnyy/stanford-dog-breed-recognition/blob/main/predict_stanford_dog.py), a command-line tool that runs the saved EfficientNet-B0 checkpoint on one image and prints the top breed probabilities.
+
+The commit register is a dated snapshot of local Git histories for three repositories. It preserves Git author and committer metadata and notes that some listed commits may not be pushed to GitHub; it is not a GitHub contribution export.
 
 <details>
 <summary><strong>Tier 2 · Broad systems and specialist builds · 5 projects</strong></summary>
