@@ -19,13 +19,13 @@
 <path d="M110 84 1090 84 1180 300 20 300Z" fill="none" stroke="#31524a" stroke-width="2"/>
 <!-- cyan architectural light rails -->
 <g fill="none" stroke="#27ffe6" stroke-linecap="round" filter="url(#glow)">
- <path d="M110 84 110 300 M1090 84 1090 300 M110 84 1090 84 M20 300 1180 300" stroke-width="3"/>
- <path d="M52 288 52 360 M1148 288 1148 360" stroke-width="2"/>
+ <path d="M110 84 110 300 M1090 84 1090 300 M110 84 1090 84 M20 300 1180 300" stroke-width="3"><animate attributeName="opacity" values=".62;1;.72;1;.62" dur="3.8s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="2.5;4;2.8" dur="3.8s" repeatCount="indefinite"/></path>
+ <path d="M52 288 52 360 M1148 288 1148 360" stroke-width="2"><animate attributeName="opacity" values=".35;1;.45" dur="2.6s" repeatCount="indefinite"/></path>
 </g>
 <g fill="none" stroke="#b0fff5" stroke-width="1.2">
  <path d="M110 84 110 300 M1090 84 1090 300 M110 84 1090 84"/>
 </g>
-<g opacity=".8" filter="url(#soft)" fill="#00e8d0"><ellipse cx="112" cy="245" rx="24" ry="90"/><ellipse cx="1088" cy="245" rx="24" ry="90"/></g>
+<g opacity=".8" filter="url(#soft)" fill="#00e8d0"><ellipse cx="112" cy="245" rx="24" ry="90"><animate attributeName="opacity" values=".35;.95;.45" dur="3.4s" repeatCount="indefinite"/></ellipse><ellipse cx="1088" cy="245" rx="24" ry="90"><animate attributeName="opacity" values=".45;.9;.35" dur="3.4s" begin=".8s" repeatCount="indefinite"/></ellipse></g>
 <!-- window -->
 <rect x="205" y="125" width="155" height="112" rx="2" fill="#071a26" stroke="#b17a4e" stroke-width="7"/>
 <path d="M282 128V234 M209 180H356" stroke="#b17a4e" stroke-width="5"/>
