@@ -1,10 +1,7 @@
 <div align="center">
-  <a href="https://damnsunnyy.github.io/Portfolio/">
-    <img src="assets/buildroom-preview.svg" alt="A glimpse inside Shubham Meghani’s interactive 3D portfolio studio. Click to explore the portfolio." width="100%" />
-  </a>
-  <br />
-  <a href="https://damnsunnyy.github.io/Portfolio/"><strong>↗ EXPLORE THE 3D PORTFOLIO</strong></a>
-  <br /><sub>Step inside the studio · explore projects · open live demos</sub>
+  <h1><a href="https://damnsunnyy.github.io/Portfolio/">↗ ENTER THE LIVE 3D STUDIO</a></h1>
+  <p><strong>Interactive room · floating project displays · live demos</strong></p>
+  <p><a href="https://damnsunnyy.github.io/Portfolio/">Open the actual portfolio</a> — this link takes you into the live WebGL experience.</p>
 </div>
 
 ## Shubham Meghani · Software Developer
@@ -17,7 +14,7 @@ MCA candidate in Pune building full-stack applications, applied machine learning
 
 [Project rankings](#project-strength-and-complexity) · [Tools](#tools-i-use) · [Contact](#find-me)
 
-The portfolio opens with an animated project map and ranks ten selected builds by scope, integration, completeness, and evidence. Open a project there to find its demo and source.
+The portfolio opens in an interactive 3D studio, with floating project displays and navigation to project details, demos, and source repositories. The ten featured builds below are ranked by scope, integration, completeness, and available evidence.
 
 ## Project strength and complexity
 
@@ -29,15 +26,16 @@ These tiers are a practical guide to resume strength, not a formal code-quality 
 | Rank | Project | Scope and evidence |
 | --- | --- | --- |
 | 1 | [ModelBench](https://github.com/damnsunnyy/ModelBench) | Local-first tabular ML workflow with leakage-safe preprocessing, model comparisons, cross-validation, and portable reports · Python, scikit-learn, JavaScript |
-| 2 | [Apply Desk](https://github.com/damnsunnyy/ApplyDesk) | Role discovery, résumé preparation, and application tracking with account-scoped data and optional email signals · JavaScript, Supabase, Gmail API |
+| 2 | [Apply Desk](https://github.com/damnsunnyy/ApplyDesk) | Job discovery and application workspace with separate Data Science/software search profiles, résumé profiles, India and early-career filters, employer job-board integrations, and remote/hybrid preferences · JavaScript, Supabase, Gmail API |
 | 3 | [Stanford Dog Breed Recognition](https://github.com/damnsunnyy/stanford-dog-breed-recognition) | 120-class EfficientNet-B0 study with saved checkpoint, research paper, official test-split results (82.26% top-1 accuracy, 81.22% macro F1), and a single-image top-k prediction CLI · Python, PyTorch |
 | 4 | [SANA / Echo](https://github.com/damnsunnyy/Echo) | Local voice-assistant prototype connecting speech recognition, Ollama actions, FastAPI/WebSocket events, and a React/Electron dashboard · Python, JavaScript |
 
 </details>
 
-### Recent project update
+### Recent project updates
 
-The Stanford Dogs repository now includes [`predict_stanford_dog.py`](https://github.com/damnsunnyy/stanford-dog-breed-recognition/blob/main/predict_stanford_dog.py), a command-line tool that runs the saved EfficientNet-B0 checkpoint on one image and prints the top breed probabilities.
+- **Stanford Dog Breed Recognition:** [predict_stanford_dog.py](https://github.com/damnsunnyy/stanford-dog-breed-recognition/blob/main/predict_stanford_dog.py) runs the saved EfficientNet-B0 checkpoint on a single image and prints the top breed probabilities. [Latest update](https://github.com/damnsunnyy/stanford-dog-breed-recognition/commit/7aa9396e298905fc946dcef90f337e0a2685b5de).
+- **Apply Desk:** recent updates added separate Data Science and Software job-search/resume profiles, India and early-career eligibility filters, remote/hybrid preferences, employer job-board configurations, and safeguards around live auto-apply. [Latest documentation update](https://github.com/damnsunnyy/ApplyDesk/commit/a3ecc02589c6449b55445273878cc5212b137239).
 
 The commit register is a dated snapshot of local Git histories for three repositories. It preserves Git author and committer metadata and notes that some listed commits may not be pushed to GitHub; it is not a GitHub contribution export.
 
@@ -65,7 +63,7 @@ The commit register is a dated snapshot of local Git histories for three reposit
 
 ### Tools I use
 
-`JavaScript` · `Python` · `Java` · `React` · `Django REST` · `FastAPI` · `PyTorch` · `scikit-learn` · `SwiftUI` · `Firebase` · `Supabase` · `GitHub Actions` · `REST APIs`
+<span>JavaScript · Python · Java · React · Django REST · FastAPI · PyTorch · scikit-learn · SwiftUI · Firebase · Supabase · Socket.IO · Electron · GitHub Actions · REST APIs</span>
 
 ### Find me
 
