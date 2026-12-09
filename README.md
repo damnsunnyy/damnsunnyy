@@ -11,7 +11,7 @@
 
 MCA candidate in Pune building full-stack applications, applied machine learning, developer tools, and iOS prototypes. I bring two months of client-focused web design experience and enjoy taking ideas from a clear problem to a working, documented project.
 
-**[Portfolio](https://damnsunnyy.github.io/Portfolio/)** · **[Resume](https://damnsunnyy.github.io/Portfolio/assets/Shubham-Meghani-Resume-2026.pdf)** · **[2026 commit register](https://damnsunnyy.github.io/Portfolio/assets/commit-register-2026.xlsx)**
+**[Portfolio](https://damnsunnyy.github.io/Portfolio/)** · **[Resume](https://damnsunnyy.github.io/Portfolio/buildroom/resume.html)** · **[2026 commit register](https://damnsunnyy.github.io/Portfolio/assets/commit-register-2026.xlsx)**
 
 ### Jump around
 
