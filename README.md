@@ -1,10 +1,10 @@
 <div align="center">
   <a href="https://damnsunnyy.github.io/Portfolio/">
-    <img src="assets/buildroom-preview.svg" alt="Animated dark 3D project banner for Shubham Meghani’s portfolio. Click to explore the project map." width="100%" />
+    <img src="assets/buildroom-preview.svg" alt="A glimpse inside Shubham Meghani’s interactive 3D portfolio studio. Click to explore the portfolio." width="100%" />
   </a>
   <br />
-  <a href="https://damnsunnyy.github.io/Portfolio/buildroom/"><strong>↗ ENTER THE 3D BUILDROOM</strong></a>
-  <br /><sub>Explore selected projects · open live demos · inspect source</sub>
+  <a href="https://damnsunnyy.github.io/Portfolio/"><strong>↗ EXPLORE THE 3D PORTFOLIO</strong></a>
+  <br /><sub>Step inside the studio · explore projects · open live demos</sub>
 </div>
 
 ## Shubham Meghani · Software Developer
