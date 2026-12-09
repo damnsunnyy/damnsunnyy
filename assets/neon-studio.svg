@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+<title id="title">Shubham Meghani — Neon 3D Studio</title>
+<desc id="desc">An animated perspective view into a dark developer studio with cyan neon architecture, warm amber desk lighting, dual monitors and a reflective floor.</desc>
+<defs>
+  <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#071311"/><stop offset="1" stop-color="#020706"/></linearGradient>
+  <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#172b28"/><stop offset="1" stop-color="#0b1715"/></linearGradient>
+  <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#172622"/><stop offset="1" stop-color="#030807"/></linearGradient>
+  <linearGradient id="desk" x2="0" y2="1"><stop stop-color="#9b5b36"/><stop offset=".2" stop-color="#34251e"/><stop offset="1" stop-color="#111817"/></linearGradient>
+  <linearGradient id="screen" x2="0" y2="1"><stop stop-color="#102b2a"/><stop offset="1" stop-color="#050d0d"/></linearGradient>
+  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>
+<rect width="1200" height="430" fill="url(#bg)"/>
+<!-- room shell -->
+<path d="M110 84 1090 84 1180 300 20 300Z" fill="url(#wall)" stroke="#28413a" stroke-width="2"/>
+<path d="M110 84 20 300 20 360 110 190Z" fill="#091a17"/>
+<path d="M1090 84 1180 300 1180 360 1090 190Z" fill="#091a17"/>
+<path d="M20 300 1180 300 1200 430 0 430Z" fill="url(#floor)"/>
+<path d="M110 84 1090 84 1180 300 20 300Z" fill="none" stroke="#31524a" stroke-width="2"/>
+<!-- cyan architectural light rails -->
+<g fill="none" stroke="#27ffe6" stroke-linecap="round" filter="url(#glow)">
+ <path d="M110 84 110 300 M1090 84 1090 300 M110 84 1090 84 M20 300 1180 300" stroke-width="3"/>
+ <path d="M52 288 52 360 M1148 288 1148 360" stroke-width="2"/>
+</g>
+<g fill="none" stroke="#b0fff5" stroke-width="1.2">
+ <path d="M110 84 110 300 M1090 84 1090 300 M110 84 1090 84"/>
+</g>
+<g opacity=".8" filter="url(#soft)" fill="#00e8d0"><ellipse cx="112" cy="245" rx="24" ry="90"/><ellipse cx="1088" cy="245" rx="24" ry="90"/></g>
+<!-- window -->
+<rect x="205" y="125" width="155" height="112" rx="2" fill="#071a26" stroke="#b17a4e" stroke-width="7"/>
+<path d="M282 128V234 M209 180H356" stroke="#b17a4e" stroke-width="5"/>
+<path d="M211 132H354V174H211Z" fill="#0c3150" opacity=".8"/>
+<path d="M211 185H354V231H211Z" fill="#0a2336" opacity=".8"/>
+<!-- framed studio notes -->
+<g stroke="#536a60" stroke-width="4" fill="#d6d0bd">
+ <rect x="435" y="130" width="105" height="92"/><rect x="568" y="130" width="105" height="92"/><rect x="701" y="130" width="105" height="92"/>
+</g>
+<g fill="#283f38" font-family="Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="middle">
+ <text x="487" y="171">BUILD</text><text x="487" y="190">CLEARLY</text>
+ <text x="620" y="171">DATA</text><text x="620" y="190">→ INSIGHT</text>
+ <text x="753" y="171">MAKE</text><text x="753" y="190">USEFUL</text>
+</g>
+<!-- shelf and warm underglow -->
+<path d="M815 230H1025V244H815Z" fill="#875334"/>
+<path d="M820 246H1020" stroke="#ffad63" stroke-width="4" filter="url(#glow)"/>
+<g fill="#b47742"><rect x="850" y="187" width="17" height="43"/><rect x="875" y="175" width="19" height="55"/><rect x="905" y="195" width="18" height="35"/></g>
+<g fill="#347b55"><path d="M970 229q-30-65-8-78q26 23 8 78M970 229q7-72 30-67q4 36-30 67M970 229q-42-42-59-20q18 31 59 20"/></g>
+<!-- desk body -->
+<path d="M255 270 930 270 1010 335 190 335Z" fill="url(#desk)" stroke="#a76a43" stroke-width="3"/>
+<path d="M190 335H1010V376H190Z" fill="#101918" stroke="#51382a" stroke-width="3"/>
+<path d="M220 376V409H260V376 M930 376V409H970V376" fill="#121b19"/>
+<path d="M205 337H997" stroke="#ff9b50" stroke-width="4" filter="url(#glow)"/>
+<!-- monitors -->
+<g stroke="#728c83" stroke-width="5" fill="#07100f">
+ <path d="M375 193H590V269H375Z"/><path d="M615 185H835V269H615Z"/>
+</g>
+<rect x="383" y="201" width="199" height="60" fill="url(#screen)"/>
+<rect x="623" y="193" width="204" height="68" fill="url(#screen)"/>
+<g stroke="#42e8c9" stroke-width="2" opacity=".85">
+ <path d="M395 215H540 M395 227H510 M395 239H558 M635 208H780 M635 221H755 M635 234H794 M635 247H740"/>
+</g>
+<g stroke="#d78d55" stroke-width="1.4" opacity=".9"><path d="M400 250H485 M650 256H740"/></g>
+<path d="M478 269V282 M726 269V282" stroke="#71867e" stroke-width="5"/>
+<path d="M445 284H515 M693 284H760" stroke="#71867e" stroke-width="5"/>
+<!-- keyboard, lamp, mug -->
+<path d="M500 294 670 294 690 309 480 309Z" fill="#17211f" stroke="#637b70"/>
+<path d="M520 299H650" stroke="#20e7d0" stroke-width="2" opacity=".8"/>
+<path d="M845 270 872 252 878 255 862 276" stroke="#c9a16c" stroke-width="5" fill="none"/>
+<path d="M865 250 892 252 884 267 858 264Z" fill="#d8a45f"/>
+<circle cx="890" cy="290" r="10" fill="#ded8c8"/><path d="M899 287q17 0 10 16q-8 5-12-1" stroke="#ded8c8" stroke-width="4" fill="none"/>
+<!-- chair -->
+<path d="M540 278Q500 250 506 216Q510 200 542 201Q572 205 575 240L567 280Z" fill="#101615" stroke="#4b6259" stroke-width="4"/>
+<path d="M520 279 510 318 M560 280 574 319 M512 318 482 331 M574 319 605 331" stroke="#87948b" stroke-width="7" stroke-linecap="round"/>
+<path d="M480 331H606" stroke="#87948b" stroke-width="6"/>
+<!-- floor reflections -->
+<g fill="none" filter="url(#soft)" opacity=".45"><path d="M110 305V414" stroke="#00f2dc" stroke-width="22"/><path d="M1090 305V414" stroke="#00f2dc" stroke-width="22"/><path d="M300 340H900" stroke="#ff8c45" stroke-width="18"/></g>
+<g fill="none" stroke="#1d8d7e" stroke-width="1" opacity=".4"><path d="M110 300 60 430 M1090 300 1140 430 M300 335 220 430 M900 335 980 430"/></g>
+<!-- floating dust / light sweep -->
+<circle cx="170" cy="260" r="3" fill="#74fff0"><animate attributeName="opacity" values=".2;1;.2" dur="2.8s" repeatCount="indefinite"/></circle>
+<circle cx="1040" cy="210" r="2.5" fill="#ffd19b"><animate attributeName="opacity" values=".2;1;.2" dur="3.4s" repeatCount="indefinite"/></circle>
+<path d="M110 84H1090" stroke="#a9fff4" stroke-width="2" stroke-dasharray="80 900" filter="url(#glow)"><animate attributeName="stroke-dashoffset" values="0;-980" dur="7s" repeatCount="indefinite"/></path>
+<!-- HUD -->
+<rect x="0" y="0" width="1200" height="68" fill="#030b0af0"/>
+<path d="M0 68H1200" stroke="#2cf5df" stroke-opacity=".4"/>
+<g transform="translate(34 10)">
+ <path d="M26 0 49 13V39L26 52 3 39V13Z" fill="#0c2928" stroke="#48ffe7" stroke-width="2" filter="url(#glow)"/>
+ <text x="26" y="32" fill="#bafff5" font-family="Arial,sans-serif" font-size="19" font-weight="bold" text-anchor="middle">SM</text>
+</g>
+<text x="104" y="31" fill="#e9fff9" font-family="Arial,sans-serif" font-size="17" letter-spacing="2">SHUBHAM MEGHANI</text>
+<text x="104" y="49" fill="#5af5dc" font-family="Arial,sans-serif" font-size="9" letter-spacing="3">INTERACTIVE PORTFOLIO</text>
+<rect x="1030" y="17" width="132" height="36" rx="18" fill="#0b2420" stroke="#42f6dc"/>
+<text x="1072" y="40" fill="#effff9" font-family="Arial,sans-serif" font-size="14">Resume</text>
+<path d="M1137 29 1144 35 1137 41" fill="none" stroke="#65ffe6" stroke-width="2"/>
+<path d="M26 390H1174" stroke="#50f5d7" stroke-opacity=".5"/>
+<rect x="365" y="385" width="470" height="34" rx="17" fill="#061311" fill-opacity=".94" stroke="#4df6dc" stroke-opacity=".75"/>
+<g fill="#d9fff6" font-family="Arial,sans-serif" font-size="11" text-anchor="middle">
+ <text x="407" y="406">⌂  HOME</text><text x="475" y="406">ABOUT</text><text x="543" y="406">PROJECTS</text><text x="611" y="406">ARCADE</text><text x="679" y="406" fill="#3bff9b">SPOTIFY</text><text x="747" y="406">RESUME</text><text x="815" y="406">GITHUB</text>
+</g>
+</svg>
