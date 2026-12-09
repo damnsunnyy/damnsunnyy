@@ -1,7 +1,7 @@
 <div align="center">
-  <h1><a href="https://damnsunnyy.github.io/Portfolio/">↗ ENTER THE LIVE 3D STUDIO</a></h1>
-  <p><strong>Interactive room · floating project displays · live demos</strong></p>
-  <p><a href="https://damnsunnyy.github.io/Portfolio/">Open the actual portfolio</a> — this link takes you into the live WebGL experience.</p>
+  <a href="https://damnsunnyy.github.io/Portfolio/"><img src="assets/neon-studio.svg" alt="Animated neon 3D studio — Shubham Meghani interactive portfolio" width="100%" /></a>
+  <p><a href="https://damnsunnyy.github.io/Portfolio/"><strong>↗ ENTER THE LIVE 3D STUDIO</strong></a></p>
+  <sub>Animated neon studio preview · open the real interactive 3D portfolio</sub>
 </div>
 
 ## Shubham Meghani · Software Developer
