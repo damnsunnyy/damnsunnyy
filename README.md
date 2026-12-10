@@ -12,9 +12,9 @@ MCA candidate in Pune building full-stack applications, applied machine learning
 
 ### Jump around
 
-[Project rankings](#project-strength-and-complexity) · [Tools](#tools-i-use) · [Contact](#find-me)
+[3D portfolio](https://damnsunnyy.github.io/Portfolio/) · [Project rankings](#project-strength-and-complexity) · [Tools](#tools-i-use) · [Contact](#find-me)
 
-The portfolio opens in an interactive 3D studio, with floating project displays and navigation to project details, demos, and source repositories. The ten featured builds below are ranked by scope, integration, completeness, and available evidence.
+The portfolio opens in a real-time 3D studio built with Three.js. Explore the room, move the camera, click the stool to focus on the dual monitors, or select the arcade cabinet and floor cushion to enter the arcade. From the seated view, each monitor opens its own section. The ten featured builds below are ranked by scope, integration, completeness, and available evidence.
 
 ## Project strength and complexity
 
