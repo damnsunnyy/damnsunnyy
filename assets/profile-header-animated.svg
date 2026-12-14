@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+  <title id="title">Shubham Meghani — Software Engineering, Applied ML and AI Systems</title>
+  <desc id="desc">Animated dark 3D-inspired orbital profile banner with software and AI engineering focus.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07111f"/><stop offset=".55" stop-color="#101b31"/><stop offset="1" stop-color="#071a22"/></linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+    <radialGradient id="core"><stop offset="0" stop-color="#67e8f9" stop-opacity=".48"/><stop offset=".55" stop-color="#0ea5e9" stop-opacity=".16"/><stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#94a3b8" stroke-opacity=".09"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="380" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="380" rx="24" fill="url(#grid)"/>
+  <circle cx="970" cy="190" r="220" fill="url(#core)"/>
+  <g transform="translate(970 190)" fill="none" stroke="url(#cyan)" filter="url(#glow)">
+    <ellipse rx="178" ry="62" stroke-width="2" opacity=".8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse rx="178" ry="62" stroke-width="1.5" opacity=".65" transform="rotate(60)">
+      <animateTransform attributeName="transform" type="rotate" from="60" to="420" dur="30s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse rx="178" ry="62" stroke-width="1.2" opacity=".5" transform="rotate(120)">
+      <animateTransform attributeName="transform" type="rotate" from="120" to="480" dur="36s" repeatCount="indefinite"/>
+    </ellipse>
+    <circle r="94" fill="url(#core)" stroke="#67e8f9" stroke-opacity=".5"/>
+    <circle r="8" fill="#a5f3fc" stroke="none"><animate attributeName="r" values="6;10;6" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="178" cy="0" r="7" fill="#34d399" stroke="none"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/></circle>
+    <circle cx="-89" cy="-154" r="5" fill="#67e8f9" stroke="none"><animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="30s" repeatCount="indefinite"/></circle>
+  </g>
+  <g fill="#67e8f9" opacity=".75">
+    <circle cx="790" cy="70" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="1120" cy="85" r="3"><animate attributeName="opacity" values=".25;1;.25" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="1090" cy="300" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="830" cy="290" r="3"><animate attributeName="opacity" values=".25;1;.25" dur="3.5s" repeatCount="indefinite"/></circle>
+  </g>
+  <path d="M76 86h58" stroke="url(#cyan)" stroke-width="5" stroke-linecap="round"/>
+  <text x="76" y="160" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="49" font-weight="750" letter-spacing="1">SHUBHAM MEGHANI</text>
+  <text x="78" y="207" fill="#dbeafe" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22">Software Engineering  ·  Applied ML  ·  AI Systems</text>
+  <text x="78" y="265" fill="#9fb3c8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">MCA — Data Science &amp; Artificial Intelligence</text>
+  <text x="78" y="296" fill="#9fb3c8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17">MIT World Peace University  /  Pune, India</text>
+  <text x="78" y="342" fill="#67e8f9" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" letter-spacing="2">BUILD  ·  EXPERIMENT  ·  SHIP</text>
+</svg>
