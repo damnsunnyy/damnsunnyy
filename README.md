@@ -54,6 +54,8 @@ Currently focused on **AI/ML engineering and full-stack engineering opportunitie
 
 </div>
 
+<!-- 3D contribution charts are regenerated automatically by GitHub Actions. -->
+
 ## 3D contribution landscape
 
 <div align="center">
