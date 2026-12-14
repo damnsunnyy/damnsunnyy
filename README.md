@@ -115,3 +115,17 @@ The projects below are maintained in this account unless explicitly marked as co
 - Keep browser-only tools usable without paid APIs or mandatory account creation where the existing architecture permits it.
 - Make backend requirements, privacy boundaries, demo-data limitations and project maturity explicit.
 - Publish measured build, accessibility and performance results only after running the relevant checks.
+
+### Local-first browser prototypes
+
+Seven browser-only prototypes are now hosted inside the Portfolio repository. They are not separate repositories and store data locally in the browser.
+
+| App | Purpose | Demo |
+|---|---|---|
+| LocalVault | Personal income, expense and bill log | [Open](https://damnsunnyy.github.io/Portfolio/local-first/LocalVault/) |
+| HireLens | Job pipeline and local skill-overlap check | [Open](https://damnsunnyy.github.io/Portfolio/local-first/HireLens/) |
+| StudyOS | Notes, flashcards and focus timer | [Open](https://damnsunnyy.github.io/Portfolio/local-first/StudyOS/) |
+| ShopLocal | Product catalogue and WhatsApp order builder | [Open](https://damnsunnyy.github.io/Portfolio/local-first/ShopLocal/) |
+| HealthDesk | Water, sleep, movement log and BMI estimate | [Open](https://damnsunnyy.github.io/Portfolio/local-first/HealthDesk/) |
+| EventPort | Event records, RSVPs and calendar export | [Open](https://damnsunnyy.github.io/Portfolio/local-first/EventPort/) |
+| CodeCanvas | HTML/CSS/JavaScript sandbox and snippet notes | [Open](https://damnsunnyy.github.io/Portfolio/local-first/CodeCanvas/) |
