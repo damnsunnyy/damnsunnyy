@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-header.svg" alt="Shubham Meghani — Software Engineering, Applied ML and AI Systems" width="100%"/>
+<img src="./assets/profile-header-animated.svg" alt="Shubham Meghani — Software Engineering, Applied ML and AI Systems" width="100%"/>
 
 <p>
   <a href="https://damnsunnyy.github.io/Portfolio/">Portfolio</a> ·
@@ -54,11 +54,27 @@ Currently focused on **AI/ML engineering and full-stack engineering opportunitie
 
 </div>
 
+## 3D contribution landscape
+
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-green-animate.svg" alt="Animated 3D GitHub contribution landscape" width="100%"/>
+
+</div>
+
 ## Contribution activity
 
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/damnsunnyy/damnsunnyy/output/github-contribution-grid-snake-dark.svg" alt="Contribution graph animation" width="100%"/>
+
+</div>
+
+## Developer achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=damnsunnyy&theme=matrix&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub achievements" width="100%"/>
 
 </div>
 
