@@ -80,3 +80,38 @@ This is a profile presentation document, not a deployable application. Keep coll
 ### Verification status
 
 Build, automated tests, accessibility, responsive behaviour, deployment availability and Lighthouse metrics must be recorded from an actual run. No score or live availability is asserted until measured.
+
+## Complete public repository index
+
+The projects below are maintained in this account unless explicitly marked as collaborator work. Prototype, research and assessment repositories are labelled by their actual scope.
+
+| Repository | What it contains | Status / deployment |
+|---|---|---|
+| [Portfolio](https://github.com/damnsunnyy/Portfolio) | Interactive 3D portfolio and project showcase | [Live](https://damnsunnyy.github.io/Portfolio/) |
+| [ApplyDesk](https://github.com/damnsunnyy/ApplyDesk) | Job search, resume preparation and application tracking | [GitHub Pages](https://damnsunnyy.github.io/ApplyDesk/) — Supabase setup required |
+| [ModelBench](https://github.com/damnsunnyy/ModelBench) | Leakage-safe tabular ML workflow and browser lab | [Live](https://damnsunnyy.github.io/ModelBench/) |
+| [Echo](https://github.com/damnsunnyy/Echo) | Local desktop voice-assistant prototype | Desktop / local services |
+| [RoadTrip](https://github.com/damnsunnyy/RoadTrip) | SwiftUI motorcycle group-ride prototype | iOS / Firebase configuration |
+| [StudentManagementSystem](https://github.com/damnsunnyy/StudentManagementSystem) | MERN student and curriculum management | [Demo](https://damnsunnyy.github.io/StudentManagementSystem/) |
+| [google-docs-clone](https://github.com/damnsunnyy/google-docs-clone) | Collaborative rich-text editor | Backend required |
+| [SiteSentry](https://github.com/damnsunnyy/SiteSentry) | Website accessibility, SEO and quality scanner | [Live](https://damnsunnyy.github.io/SiteSentry/) |
+| [RunScope](https://github.com/damnsunnyy/RunScope) | GitHub Actions metrics dashboard | [Live](https://damnsunnyy.github.io/RunScope/) |
+| [RepoRadar](https://github.com/damnsunnyy/RepoRadar) | Public GitHub profile and repository explorer | [Live](https://damnsunnyy.github.io/RepoRadar/) |
+| [HTML-DOM-Visualizer](https://github.com/damnsunnyy/HTML-DOM-Visualizer) | Custom HTML parser and DOM tree explorer | [Live](https://damnsunnyy.github.io/HTML-DOM-Visualizer/) |
+| [Attendance-Desk](https://github.com/damnsunnyy/Attendance-Desk) | Attendance and leave management | [Demo](https://damnsunnyy.github.io/Attendance-Desk/) — sample data only |
+| [TODO-APP](https://github.com/damnsunnyy/TODO-APP) | Django task manager and browser demo | [Demo](https://damnsunnyy.github.io/TODO-APP/) |
+| [react-streaming-catalog](https://github.com/damnsunnyy/react-streaming-catalog) | React streaming catalogue interface | [Demo](https://damnsunnyy.github.io/react-streaming-catalog/) |
+| [amazon-prime-video-clone](https://github.com/damnsunnyy/amazon-prime-video-clone) | Django streaming-catalogue learning project | Backend required |
+| [stanford-dog-breed-recognition](https://github.com/damnsunnyy/stanford-dog-breed-recognition) | 120-class dog-breed computer-vision research | Research / model checkpoints |
+| [resume_ats](https://github.com/damnsunnyy/resume_ats) | Java / Spring Boot resume-screening application | Backend required |
+| [insiderone-saved-jobs](https://github.com/damnsunnyy/insiderone-saved-jobs) | Node.js saved-jobs work sample | Local Node.js app |
+| [cca](https://github.com/damnsunnyy/cca) | CCA2 assessment artifact | Assessment file |
+
+**Collaborator project:** [InsightX](https://github.com/Shubham01-shubh/InsightX) — CSV/JSON analytics workspace. This repository is owned by a different GitHub account.
+
+## Current engineering direction
+
+- Improve the 3D portfolio without removing the existing room, SM identity or navigation interactions.
+- Keep browser-only tools usable without paid APIs or mandatory account creation where the existing architecture permits it.
+- Make backend requirements, privacy boundaries, demo-data limitations and project maturity explicit.
+- Publish measured build, accessibility and performance results only after running the relevant checks.
