@@ -70,3 +70,13 @@ The commit register is a dated snapshot of local Git histories for three reposit
 [LinkedIn](https://linkedin.com/in/shubham-meghani/) · [Email](mailto:shubham.meghani.work@gmail.com) · [All GitHub repositories](https://github.com/damnsunnyy?tab=repositories)
 
 <div align="center"><sub>Build across disciplines · show the evidence · keep learning</sub></div>
+
+## Project scope and engineering notes
+
+> **Project focus:** GitHub profile README linking Shubham Meghani’s portfolio, engineering projects and contact channels.
+
+This is a profile presentation document, not a deployable application. Keep collaborator attribution, prototype status and measured results explicit.
+
+### Verification status
+
+Build, automated tests, accessibility, responsive behaviour, deployment availability and Lighthouse metrics must be recorded from an actual run. No score or live availability is asserted until measured.
