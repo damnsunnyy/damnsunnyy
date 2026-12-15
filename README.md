@@ -116,6 +116,8 @@ SwiftUI · Firebase Firestore · Core Location · MapKit
 </tr>
 </table>
 
+<div align="center"><sub>If a project is useful to you, consider starring its repository — genuine stars help other developers discover work worth using.</sub></div>
+
 ## Toolbox
 
 **AI**
