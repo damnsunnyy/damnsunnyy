@@ -2,13 +2,13 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0B0014,55:190A31,100:2A0A4A&text=Shubham%20Meghani&fontColor=E9D5FF&fontSize=46&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Building%20AI%20Tools%20%7C%20Open%20Source&descAlignY=61&descSize=14&animation=twinkling" width="100%" alt="Shubham Meghani — deep purple cosmic header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0B0014,55:190A31,100:2A0A4A&text=Shubham%20Meghani&fontColor=E9D5FF&fontSize=46&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Product%20Engineering%20%7C%20Applied%20ML&descAlignY=61&descSize=14&animation=twinkling" width="100%" alt="Shubham Meghani — deep purple cosmic header"/>
 
 <a href="https://github.com/damnsunnyy"><img src="https://github.com/damnsunnyy.png" width="112" height="112" alt="Shubham Meghani GitHub avatar" style="border-radius:50%;border:2px solid #A855F7;"/></a>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=19&duration=3000&pause=900&color=E9D5FF&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Shubham+Meghani;Full-Stack+Developer;Building+AI+Tools;Open+Source+Contributor" alt="Typing introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=19&duration=3000&pause=900&color=E9D5FF&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Shubham+Meghani;Full-Stack+Developer;Applied+ML+%26+Local+Systems;Open+Source+Contributor" alt="Typing introduction"/>
 
 <br/>
 
@@ -36,7 +36,7 @@
 
 ## From idea to production.
 
-I build practical full-stack and AI tools that solve real problems.  
+I build full-stack products, developer tools, and applied machine-learning systems that solve real problems.  
 My focus is clean interfaces, local-first and zero-cost architecture, and dependable end-to-end workflows.  
 I value shipping usable products, thoughtful engineering, and measurable functionality over tutorial projects.
 
