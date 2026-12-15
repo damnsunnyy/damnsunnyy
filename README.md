@@ -24,11 +24,9 @@
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=damnsunnyy&theme=discord&no-frame=true&no-bg=true&margin-w=8&margin-h=8&row=2&column=7" width="100%" alt="GitHub achievements earned by this account"/>
+<a href="https://github.com/damnsunnyy"><img src="https://img.shields.io/badge/Pull%20Shark-Earned-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Pull Shark — earned"/></a>
 
-<a href="https://github.com/damnsunnyy?tab=achievements"><img src="https://img.shields.io/badge/Quickdraw-Earned-F2A541?style=flat-square&logo=github&logoColor=white" alt="Quickdraw achievement earned"/></a> <a href="https://github.com/damnsunnyy?tab=achievements"><img src="https://img.shields.io/badge/Pull%20Shark-Earned-A855F7?style=flat-square&logo=github&logoColor=white" alt="Pull Shark achievement earned"/></a>
-
-<sub>Official GitHub achievements are visible on the <a href="https://github.com/damnsunnyy?tab=achievements">Achievements tab</a>. The trophy board below is a separate live profile-statistics widget.</sub>
+<sub>Verified GitHub achievement. New achievements appear here only after GitHub awards them.</sub>
 
 </div>
 
@@ -48,7 +46,7 @@ I value shipping usable products, thoughtful engineering, and measurable functio
 
 **Offline voice assistant**
 
-A locally operated voice assistant built around Ollama, FastAPI, and speech-processing components. It supports voice-driven interaction and local language-model inference, keeping the core assistant workflow on-device.
+An offline voice assistant built around Ollama, FastAPI, and speech processing. It brings voice-driven interaction and local language-model inference on-device.
 
 Python · Ollama · FastAPI · Whisper
 
@@ -62,7 +60,7 @@ Python · Ollama · FastAPI · Whisper
 
 **Private job-automation workspace**
 
-A localhost-first internship discovery and application workflow. It brings chat, execution logs, and metrics into one interface, with n8n workflows, Docker, macOS notifications, and local Ollama-assisted discovery and application support. Designed around private local operation without a hosted sign-in flow.
+A job-search and application-management workspace with account-scoped profiles, role discovery, application tracking, resume tailoring, and email status signals. Its Wellfound browser helper includes a dry-run mode, explicit live-run controls, duplicate protection, and profile-aware form handling.
 
 Ollama · n8n · Docker · Automation
 
@@ -100,7 +98,7 @@ Python · FastAPI · React · Electron · Ollama
 </tr>
 </table>
 
-## AI agents & tools
+## Toolbox
 
 **AI**
 
@@ -137,11 +135,11 @@ Python · FastAPI · React · Electron · Ollama
 
 </div>
 
-## Neural Commits
+## Shipping rhythm
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Contribution%20activity-Neural%20Commits-A855F7?style=flat-square&labelColor=0B0014" alt="Neural Commits"/>
+<img src="https://img.shields.io/badge/Build%20in%20public-Shipping%20rhythm-A855F7?style=flat-square&labelColor=0B0014" alt="Build in public"/>
 
 <br/><br/>
 
