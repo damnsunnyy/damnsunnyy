@@ -17,6 +17,8 @@
 <img src="https://img.shields.io/badge/Location-India-A855F7?style=flat-square&labelColor=190A31" alt="Based in India"/>
 <img src="https://github.com/damnsunnyy/Portfolio/actions/workflows/deploy.yml/badge.svg?branch=main" alt="Portfolio deployment status"/>
 <img src="https://github.com/damnsunnyy/ApplyDesk/actions/workflows/job-discovery-tests.yml/badge.svg?branch=main" alt="ApplyDesk CI status"/>
+<img src="https://github.com/damnsunnyy/Echo/actions/workflows/ci.yml/badge.svg?branch=main" alt="Echo CI status"/>
+<img src="https://github.com/damnsunnyy/RoadTrip/actions/workflows/ios-ci.yml/badge.svg?branch=main" alt="RoadTrip iOS CI status"/>
 
 </div>
 
