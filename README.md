@@ -15,6 +15,8 @@
 <img src="https://img.shields.io/badge/Available%20for-Internships-A855F7?style=flat-square&labelColor=190A31" alt="Available for internships"/>
 <img src="https://img.shields.io/badge/Work%20style-Remote--first-7C3AED?style=flat-square&labelColor=190A31" alt="Remote first"/>
 <img src="https://img.shields.io/badge/Location-India-A855F7?style=flat-square&labelColor=190A31" alt="Based in India"/>
+<img src="https://github.com/damnsunnyy/Portfolio/actions/workflows/deploy.yml/badge.svg?branch=main" alt="Portfolio deployment status"/>
+<img src="https://github.com/damnsunnyy/ApplyDesk/actions/workflows/job-discovery-tests.yml/badge.svg?branch=main" alt="ApplyDesk CI status"/>
 
 </div>
 
@@ -24,7 +26,7 @@
 
 <div align="center">
 
-<a href="https://github.com/damnsunnyy"><img src="https://img.shields.io/badge/Pull%20Shark-Earned-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Pull Shark — earned"/></a>
+<a href="https://github.com/damnsunnyy"><img src="https://img.shields.io/badge/Quickdraw-Earned-D97706?style=for-the-badge&logo=github&logoColor=white" alt="Quickdraw — earned"/></a> <a href="https://github.com/damnsunnyy"><img src="https://img.shields.io/badge/Pull%20Shark-Earned-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Pull Shark — earned"/></a>
 
 <sub>Verified GitHub achievement. New achievements appear here only after GitHub awards them.</sub>
 
