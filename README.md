@@ -26,7 +26,9 @@
 
 <img src="https://github-profile-trophy.vercel.app/?username=damnsunnyy&theme=discord&no-frame=true&no-bg=true&margin-w=8&margin-h=8&row=2&column=7" width="100%" alt="GitHub achievements earned by this account"/>
 
-<sub>Live achievement showcase — trophies reflect qualifying GitHub activity.</sub>
+<a href="https://github.com/damnsunnyy?tab=achievements"><img src="https://img.shields.io/badge/Quickdraw-Earned-F2A541?style=flat-square&logo=github&logoColor=white" alt="Quickdraw achievement earned"/></a> <a href="https://github.com/damnsunnyy?tab=achievements"><img src="https://img.shields.io/badge/Pull%20Shark-Earned-A855F7?style=flat-square&logo=github&logoColor=white" alt="Pull Shark achievement earned"/></a>
+
+<sub>Official GitHub achievements are visible on the <a href="https://github.com/damnsunnyy?tab=achievements">Achievements tab</a>. The trophy board below is a separate live profile-statistics widget.</sub>
 
 </div>
 
