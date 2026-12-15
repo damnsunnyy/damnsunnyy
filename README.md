@@ -147,6 +147,16 @@ Python · FastAPI · React · Electron · Ollama
 
 </div>
 
+### Contribution landscape
+
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution calendar, generated automatically each day"/>
+
+<sub>3D contribution calendar · Automatically refreshed by GitHub Actions.</sub>
+
+</div>
+
 ## Shipping rhythm
 
 <div align="center">
