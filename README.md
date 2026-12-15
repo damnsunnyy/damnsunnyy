@@ -20,6 +20,16 @@
 
 ---
 
+## GitHub achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=damnsunnyy&theme=discord&no-frame=true&no-bg=true&margin-w=8&margin-h=8&row=2&column=7" width="100%" alt="GitHub achievements earned by this account"/>
+
+<sub>Live achievement showcase — trophies reflect qualifying GitHub activity.</sub>
+
+</div>
+
 ## From idea to production.
 
 I build practical full-stack and AI tools that solve real problems.  
