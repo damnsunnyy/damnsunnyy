@@ -28,7 +28,7 @@
 
 <div align="center">
 
-<a href="https://github.com/damnsunnyy"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="104" alt="Official GitHub Quickdraw achievement"/></a> <a href="https://github.com/damnsunnyy"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="104" alt="Official GitHub Pull Shark achievement"/></a>
+<a href="https://github.com/damnsunnyy"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="104" alt="Official GitHub Quickdraw achievement"/></a> <a href="https://github.com/damnsunnyy"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="104" alt="Official GitHub Pull Shark bronze achievement, tier two"/></a>
 
 <sub>Official GitHub achievement artwork. Both achievements are currently visible on this account's public profile.</sub>
 
