@@ -54,16 +54,17 @@ I value shipping usable products, thoughtful engineering, and measurable functio
 <tr>
 <td width="50%" valign="top">
 
-### [Echo](https://github.com/damnsunnyy/Echo)
+### [Local-first Studio](https://damnsunnyy.github.io/Portfolio/local-first/)
 
-**Local-first desktop voice assistant**
+**Seven focused browser applications**
 
-A desktop voice assistant combining Faster Whisper transcription, local Ollama inference, a FastAPI event service, and a React/Electron interface. Wake-word listening and allowlisted desktop actions keep the workflow grounded on-device.
+A suite of independent tools for finance, job tracking, study, local commerce, routines, events, and code. Each has its own visual identity and workflow, local persistence, import/export, and path-aware offline caching.
 
-Python · Faster Whisper · Ollama · FastAPI · React · Electron
+HTML · CSS · JavaScript · Service Workers · PWA
 
 <br/>
-<a href="https://github.com/damnsunnyy/Echo"><img src="https://img.shields.io/badge/Repository-7C3AED?style=flat-square&logo=github&logoColor=white" alt="Echo repository"/></a>
+<a href="https://github.com/damnsunnyy/Portfolio/tree/main/local-first"><img src="https://img.shields.io/badge/Source-7C3AED?style=flat-square&logo=github&logoColor=white" alt="Local-first source"/></a>
+<a href="https://github.com/damnsunnyy/Portfolio/actions/workflows/local-first-checks.yml"><img src="https://github.com/damnsunnyy/Portfolio/actions/workflows/local-first-checks.yml/badge.svg?branch=main" alt="Local-first checks"/></a>
 
 </td>
 <td width="50%" valign="top">
@@ -72,7 +73,7 @@ Python · Faster Whisper · Ollama · FastAPI · React · Electron
 
 **Private job-automation workspace**
 
-A job-search and application-management workspace with account-scoped profiles, role discovery, application tracking, resume tailoring, and email status signals. Its Wellfound browser helper includes a dry-run mode, explicit live-run controls, duplicate protection, and profile-aware form handling.
+A job-search and application-management workspace with account-scoped profiles, role discovery, application tracking, resume tailoring, and email status signals. Its browser helper includes dry-run mode, explicit live-run controls, duplicate protection, and profile-aware form handling.
 
 Ollama · n8n · Docker · Automation
 
@@ -94,17 +95,22 @@ Python · FastAPI · React · Electron · Ollama
 
 <br/>
 <a href="https://github.com/damnsunnyy/Echo"><img src="https://img.shields.io/badge/Repository-7C3AED?style=flat-square&logo=github&logoColor=white" alt="Echo repository"/></a>
+<a href="https://github.com/damnsunnyy/Echo/actions/workflows/ci.yml"><img src="https://github.com/damnsunnyy/Echo/actions/workflows/ci.yml/badge.svg?branch=main" alt="Echo CI"/></a>
 
 </td>
 <td width="50%" valign="top">
 
-### Engineering approach
+### [RoadTrip](https://github.com/damnsunnyy/RoadTrip)
 
-- Local inference and privacy-aware workflows
-- API-first application architecture
-- Practical automation and integrations
-- Responsive interfaces and clear UX
-- Reproducible development with Git and Docker
+**SwiftUI motorcycle group-ride prototype**
+
+A small iOS app for creating rides, sharing six-character invite codes, managing a six-rider roster, and viewing consent-based location updates through Firestore and MapKit.
+
+SwiftUI · Firebase Firestore · Core Location · MapKit
+
+<br/>
+<a href="https://github.com/damnsunnyy/RoadTrip"><img src="https://img.shields.io/badge/Repository-7C3AED?style=flat-square&logo=github&logoColor=white" alt="RoadTrip repository"/></a>
+<a href="https://github.com/damnsunnyy/RoadTrip/actions/workflows/ios-ci.yml"><img src="https://github.com/damnsunnyy/RoadTrip/actions/workflows/ios-ci.yml/badge.svg?branch=main" alt="RoadTrip CI"/></a>
 
 </td>
 </tr>
