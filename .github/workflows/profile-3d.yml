@@ -20,13 +20,13 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - name: Checkout profile repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Generate 3D contribution charts
-        uses: yoshi389111/github-profile-3d-contrib@latest
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
@@ -35,11 +35,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git pull --rebase origin "$GITHUB_REF_NAME"
           git add -A profile-3d-contrib
-          if ! git diff --cached --quiet; then
-            git commit -m "chore: refresh 3D contribution profile"
-            git push
-          else
+          if git diff --cached --quiet; then
             echo "Generated charts are already up to date."
+          else
+            git commit -m "chore: refresh 3D contribution profile"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
