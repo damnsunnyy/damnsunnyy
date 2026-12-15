@@ -15,10 +15,16 @@
 <img src="https://img.shields.io/badge/Available%20for-Internships-A855F7?style=flat-square&labelColor=190A31" alt="Available for internships"/>
 <img src="https://img.shields.io/badge/Work%20style-Remote--first-7C3AED?style=flat-square&labelColor=190A31" alt="Remote first"/>
 <img src="https://img.shields.io/badge/Location-India-A855F7?style=flat-square&labelColor=190A31" alt="Based in India"/>
-<img src="https://github.com/damnsunnyy/Portfolio/actions/workflows/deploy.yml/badge.svg?branch=main" alt="Portfolio deployment status"/>
-<img src="https://github.com/damnsunnyy/ApplyDesk/actions/workflows/job-discovery-tests.yml/badge.svg?branch=main" alt="ApplyDesk CI status"/>
-<img src="https://github.com/damnsunnyy/Echo/actions/workflows/ci.yml/badge.svg?branch=main" alt="Echo CI status"/>
-<img src="https://github.com/damnsunnyy/RoadTrip/actions/workflows/ios-ci.yml/badge.svg?branch=main" alt="RoadTrip iOS CI status"/>
+<a href="https://github.com/damnsunnyy/Portfolio/actions/workflows/deploy.yml"><img src="https://github.com/damnsunnyy/Portfolio/actions/workflows/deploy.yml/badge.svg?branch=main" alt="Portfolio Pages deployment"/></a>
+<a href="https://github.com/damnsunnyy/Portfolio/actions/workflows/local-first-checks.yml"><img src="https://github.com/damnsunnyy/Portfolio/actions/workflows/local-first-checks.yml/badge.svg?branch=main" alt="Local-first suite checks"/></a>
+<a href="https://github.com/damnsunnyy/ApplyDesk/actions/workflows/job-discovery-tests.yml"><img src="https://github.com/damnsunnyy/ApplyDesk/actions/workflows/job-discovery-tests.yml/badge.svg?branch=main" alt="ApplyDesk CI"/></a>
+<a href="https://github.com/damnsunnyy/Echo/actions/workflows/ci.yml"><img src="https://github.com/damnsunnyy/Echo/actions/workflows/ci.yml/badge.svg?branch=main" alt="Echo CI"/></a>
+<a href="https://github.com/damnsunnyy/RoadTrip/actions/workflows/ios-ci.yml"><img src="https://github.com/damnsunnyy/RoadTrip/actions/workflows/ios-ci.yml/badge.svg?branch=main" alt="RoadTrip iOS CI"/></a>
+<a href="https://github.com/damnsunnyy/ModelBench/actions/workflows/python-quality.yml"><img src="https://github.com/damnsunnyy/ModelBench/actions/workflows/python-quality.yml/badge.svg?branch=main" alt="ModelBench Python quality"/></a>
+<a href="https://github.com/damnsunnyy/SiteSentry/actions/workflows/python-quality.yml"><img src="https://github.com/damnsunnyy/SiteSentry/actions/workflows/python-quality.yml/badge.svg?branch=main" alt="SiteSentry Python quality"/></a>
+<a href="https://github.com/damnsunnyy/resume_ats/actions/workflows/ci.yml"><img src="https://github.com/damnsunnyy/resume_ats/actions/workflows/ci.yml/badge.svg?branch=main" alt="Resume ATS CI"/></a>
+<a href="https://github.com/damnsunnyy/StudentManagementSystem/actions/workflows/ci.yml"><img src="https://github.com/damnsunnyy/StudentManagementSystem/actions/workflows/ci.yml/badge.svg?branch=main" alt="NexaCampus CI"/></a>
+<a href="https://github.com/damnsunnyy/insiderone-saved-jobs/actions/workflows/ci.yml"><img src="https://github.com/damnsunnyy/insiderone-saved-jobs/actions/workflows/ci.yml/badge.svg?branch=main" alt="Saved Jobs API CI"/></a>
 
 </div>
 
@@ -28,9 +34,11 @@
 
 <div align="center">
 
-<a href="https://github.com/damnsunnyy"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="104" alt="Official GitHub Quickdraw achievement"/></a> <a href="https://github.com/damnsunnyy"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="104" alt="Official GitHub Pull Shark bronze achievement, tier two"/></a>
+<a href="https://github.com/damnsunnyy?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="76" alt="GitHub Quickdraw achievement"/></a>
+<a href="https://github.com/damnsunnyy?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="76" alt="GitHub YOLO achievement"/></a>
+<a href="https://github.com/damnsunnyy?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-bronze.png" width="76" alt="GitHub Pull Shark bronze achievement"/></a>
 
-<sub>Quickdraw · Pull Shark (Tier 2) — official GitHub achievement artwork.</sub>
+<sub>Quickdraw · YOLO · Pull Shark Bronze — official GitHub achievement artwork. Open the profile achievements tab to confirm award visibility.</sub>
 
 </div>
 
@@ -46,16 +54,16 @@ I value shipping usable products, thoughtful engineering, and measurable functio
 <tr>
 <td width="50%" valign="top">
 
-### [Sana](https://github.com/damnsunnyy/Sana)
+### [Echo](https://github.com/damnsunnyy/Echo)
 
-**Offline voice assistant**
+**Local-first desktop voice assistant**
 
-An offline voice assistant built around Ollama, FastAPI, and speech processing. It brings voice-driven interaction and local language-model inference on-device.
+A desktop voice assistant combining Faster Whisper transcription, local Ollama inference, a FastAPI event service, and a React/Electron interface. Wake-word listening and allowlisted desktop actions keep the workflow grounded on-device.
 
-Python · Ollama · FastAPI · Whisper
+Python · Faster Whisper · Ollama · FastAPI · React · Electron
 
 <br/>
-<a href="https://github.com/damnsunnyy/Sana"><img src="https://img.shields.io/badge/Repository-7C3AED?style=flat-square&logo=github&logoColor=white" alt="Sana repository"/></a>
+<a href="https://github.com/damnsunnyy/Echo"><img src="https://img.shields.io/badge/Repository-7C3AED?style=flat-square&logo=github&logoColor=white" alt="Echo repository"/></a>
 
 </td>
 <td width="50%" valign="top">
