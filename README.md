@@ -34,11 +34,10 @@
 
 <div align="center">
 
-<a href="https://github.com/damnsunnyy?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="76" alt="GitHub Quickdraw achievement"/></a>
-<a href="https://github.com/damnsunnyy?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="76" alt="GitHub YOLO achievement"/></a>
-<a href="https://github.com/damnsunnyy?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-bronze.png" width="76" alt="GitHub Pull Shark bronze achievement"/></a>
+<a href="https://github.com/damnsunnyy?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="76" alt="Earned GitHub Quickdraw achievement"/></a>
+<a href="https://github.com/damnsunnyy?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-bronze.png" width="76" alt="Earned GitHub Pull Shark Bronze achievement"/></a>
 
-<sub>Quickdraw · YOLO · Pull Shark Bronze — official GitHub achievement artwork. Open the profile achievements tab to confirm award visibility.</sub>
+<sub>Quickdraw · Pull Shark Bronze — earned achievements. See the live <a href="https://github.com/damnsunnyy?tab=achievements">GitHub achievements page</a> for verified status.</sub>
 
 </div>
 
