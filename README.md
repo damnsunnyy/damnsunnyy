@@ -134,7 +134,7 @@ Explore the full [project directory](https://damnsunnyy.github.io/Portfolio/#sel
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,java,html,css,react,nodejs,express,fastapi,django,flask,postgres,mongodb,mysql,supabase,sqlite,pytorch,sklearn,git,github,docker,vscode&perline=8" alt="Technology stack: Python, JavaScript, TypeScript, Java, React, Node.js, FastAPI, Django, databases, PyTorch, scikit-learn, Git, Docker and development tools"/>
+<img src="https://skillicons.dev/icons?i=python,js,java,html,css,react,nodejs,express,fastapi,django,postgres,mongodb,mysql,supabase,sqlite,pytorch,sklearn,git,github,docker,vscode&perline=8" alt="Technology stack: Python, JavaScript, TypeScript, Java, React, Node.js, FastAPI, Django, databases, PyTorch, scikit-learn, Git, Docker and development tools"/>
 
 </div>
 
