@@ -161,7 +161,7 @@ JavaScript · GitHub Actions · APIs
 - [RepoRadar](https://github.com/damnsunnyy/RepoRadar) — searchable map of public GitHub repositories.
 - [InsightX](https://github.com/Shubham01-shubh/InsightX) — collaborator project for data cleaning and analytics; [live demo](https://shubham01-shubh.github.io/InsightX/).
 
-Explore the full [project directory](https://damnsunnyy.github.io/Portfolio/#selected-work) and the [seven-app Local-first Studio](https://damnsunnyy.github.io/Portfolio/local-first/).
+Explore all 27 [project entries](https://damnsunnyy.github.io/Portfolio/#selected-work) and the [seven-app Local-first Studio](https://damnsunnyy.github.io/Portfolio/local-first/).
 
 ## Technology
 
