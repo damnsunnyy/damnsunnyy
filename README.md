@@ -1,182 +1,158 @@
-<!-- Profile README for github.com/damnsunnyy -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0B0014,55:190A31,100:2A0A4A&text=Shubham%20Meghani&fontColor=E9D5FF&fontSize=46&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Product%20Engineering%20%7C%20Applied%20ML&descAlignY=61&descSize=14&animation=twinkling" width="100%" alt="Shubham Meghani — deep purple cosmic header"/>
+<img src="./assets/profile-banner.svg" width="100%" alt="Shubham Meghani — full-stack engineering and applied machine learning"/>
 
-<a href="https://github.com/damnsunnyy"><img src="https://github.com/damnsunnyy.png" width="112" height="112" alt="Shubham Meghani GitHub avatar" style="border-radius:50%;border:2px solid #A855F7;"/></a>
+<h1>Shubham Meghani</h1>
 
-<br/>
+**Full-Stack Developer · Applied ML · Product-minded Engineer**
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=19&duration=3000&pause=900&color=E9D5FF&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Shubham+Meghani;Full-Stack+Developer;Applied+ML+%26+Local+Systems;Open+Source+Contributor" alt="Typing introduction"/>
+Pune, India · MCA — Data Science & AI, MIT World Peace University (2025–2027)
 
-<br/>
+[Portfolio](https://damnsunnyy.github.io/Portfolio/) · [Résumé](https://damnsunnyy.github.io/Portfolio/assets/Shubham-Meghani-Resume-2026.pdf) · [LinkedIn](https://www.linkedin.com/in/shubham-meghani/) · [Email](mailto:shubham.meghani.work@gmail.com)
 
-<img src="https://img.shields.io/badge/Available%20for-Internships-A855F7?style=flat-square&labelColor=190A31" alt="Available for internships"/>
-<img src="https://img.shields.io/badge/Work%20style-Remote--first-7C3AED?style=flat-square&labelColor=190A31" alt="Remote first"/>
-<img src="https://img.shields.io/badge/Location-India-A855F7?style=flat-square&labelColor=190A31" alt="Based in India"/>
-<a href="https://github.com/damnsunnyy/Portfolio/actions/workflows/deploy.yml"><img src="https://github.com/damnsunnyy/Portfolio/actions/workflows/deploy.yml/badge.svg?branch=main" alt="Portfolio Pages deployment"/></a>
-<a href="https://github.com/damnsunnyy/Portfolio/actions/workflows/local-first-checks.yml"><img src="https://github.com/damnsunnyy/Portfolio/actions/workflows/local-first-checks.yml/badge.svg?branch=main" alt="Local-first suite checks"/></a>
-<a href="https://github.com/damnsunnyy/ApplyDesk/actions/workflows/job-discovery-tests.yml"><img src="https://github.com/damnsunnyy/ApplyDesk/actions/workflows/job-discovery-tests.yml/badge.svg?branch=main" alt="ApplyDesk CI"/></a>
-<a href="https://github.com/damnsunnyy/Echo/actions/workflows/ci.yml"><img src="https://github.com/damnsunnyy/Echo/actions/workflows/ci.yml/badge.svg?branch=main" alt="Echo CI"/></a>
-<a href="https://github.com/damnsunnyy/RoadTrip/actions/workflows/ios-ci.yml"><img src="https://github.com/damnsunnyy/RoadTrip/actions/workflows/ios-ci.yml/badge.svg?branch=main" alt="RoadTrip iOS CI"/></a>
-<a href="https://github.com/damnsunnyy/ModelBench/actions/workflows/python-quality.yml"><img src="https://github.com/damnsunnyy/ModelBench/actions/workflows/python-quality.yml/badge.svg?branch=main" alt="ModelBench Python quality"/></a>
-<a href="https://github.com/damnsunnyy/SiteSentry/actions/workflows/python-quality.yml"><img src="https://github.com/damnsunnyy/SiteSentry/actions/workflows/python-quality.yml/badge.svg?branch=main" alt="SiteSentry Python quality"/></a>
-<a href="https://github.com/damnsunnyy/resume_ats/actions/workflows/ci.yml"><img src="https://github.com/damnsunnyy/resume_ats/actions/workflows/ci.yml/badge.svg?branch=main" alt="Resume ATS CI"/></a>
-<a href="https://github.com/damnsunnyy/StudentManagementSystem/actions/workflows/ci.yml"><img src="https://github.com/damnsunnyy/StudentManagementSystem/actions/workflows/ci.yml/badge.svg?branch=main" alt="NexaCampus CI"/></a>
-<a href="https://github.com/damnsunnyy/insiderone-saved-jobs/actions/workflows/ci.yml"><img src="https://github.com/damnsunnyy/insiderone-saved-jobs/actions/workflows/ci.yml/badge.svg?branch=main" alt="Saved Jobs API CI"/></a>
+<sub>Open to six-month remote internship opportunities from January 2027.</sub>
+
+[![Portfolio deployment](https://github.com/damnsunnyy/Portfolio/actions/workflows/deploy.yml/badge.svg?branch=main)](https://github.com/damnsunnyy/Portfolio/actions/workflows/deploy.yml)
+[![Local-first checks](https://github.com/damnsunnyy/Portfolio/actions/workflows/local-first-checks.yml/badge.svg?branch=main)](https://github.com/damnsunnyy/Portfolio/actions/workflows/local-first-checks.yml)
+[![Portfolio runtime checks](https://github.com/damnsunnyy/Portfolio/actions/workflows/portfolio-checks.yml/badge.svg?branch=main)](https://github.com/damnsunnyy/Portfolio/actions/workflows/portfolio-checks.yml)
 
 </div>
 
 ---
 
-## GitHub achievements
+## About
 
-<div align="center">
+I build practical software across full-stack web development, applied machine learning, and local-first tools. I enjoy taking a problem from data or user workflow through architecture, implementation, testing, and a usable interface.
 
-<a href="https://github.com/damnsunnyy?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="76" alt="Earned GitHub Quickdraw achievement"/></a>
-<a href="https://github.com/damnsunnyy?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-bronze.png" width="76" alt="Earned GitHub Pull Shark Bronze achievement"/></a>
+**Engineering focus**
+- **Full-stack systems:** React, JavaScript, Node.js, Express, FastAPI, REST APIs, authentication, and data persistence.
+- **Applied ML:** Python, scikit-learn, PyTorch, data preparation, leakage-safe preprocessing, cross-validation, and model evaluation.
+- **Product quality:** responsive interfaces, accessible interactions, clear documentation, automated checks, and dependable user workflows.
 
-<sub>Quickdraw · Pull Shark Bronze — earned achievements. See the live <a href="https://github.com/damnsunnyy?tab=achievements">GitHub achievements page</a> for verified status.</sub>
+Currently completing an MCA in Data Science & AI at MIT World Peace University. Previously completed a BCA at LNCT Group of Colleges. I also have two months of web-design internship experience at Poho, working on WordPress customisation, responsive layouts, and client-requested UI fixes.
 
-</div>
-
-## From idea to production.
-
-I build full-stack products, developer tools, and applied machine-learning systems that solve real problems.  
-My focus is clean interfaces, local-first and zero-cost architecture, and dependable end-to-end workflows.  
-I value shipping usable products, thoughtful engineering, and measurable functionality over tutorial projects.
-
-## Selected projects
+## Selected work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [Local-first Studio](https://damnsunnyy.github.io/Portfolio/local-first/)
+### [ModelBench](https://github.com/damnsunnyy/ModelBench)
 
-**Seven focused browser applications**
+**Local-first tabular ML workbench**
 
-A suite of independent tools for finance, job tracking, study, local commerce, routines, events, and code. Each has its own visual identity and workflow, local persistence, import/export, and path-aware offline caching.
+Leakage-safe preprocessing, model comparison, cross-validation, and portable evaluation reports with Macro F1 / R² metrics.
 
-HTML · CSS · JavaScript · Service Workers · PWA
+Python · scikit-learn · Pandas
 
-<br/>
-<a href="https://github.com/damnsunnyy/Portfolio/tree/main/local-first"><img src="https://img.shields.io/badge/Source-7C3AED?style=flat-square&logo=github&logoColor=white" alt="Local-first source"/></a>
-<a href="https://github.com/damnsunnyy/Portfolio/actions/workflows/local-first-checks.yml"><img src="https://github.com/damnsunnyy/Portfolio/actions/workflows/local-first-checks.yml/badge.svg?branch=main" alt="Local-first checks"/></a>
+[Source](https://github.com/damnsunnyy/ModelBench) · [Live demo](https://damnsunnyy.github.io/ModelBench/)
 
 </td>
 <td width="50%" valign="top">
 
 ### [ApplyDesk](https://github.com/damnsunnyy/ApplyDesk)
 
-**Private job-automation workspace**
+**Job-search and application workspace**
 
-A job-search and application-management workspace with account-scoped profiles, role discovery, application tracking, resume tailoring, and email status signals. Its browser helper includes dry-run mode, explicit live-run controls, duplicate protection, and profile-aware form handling.
+Role discovery, account-scoped application tracking, résumé preparation, and optional Gmail workflow integration. The public demo is currently withheld while it is under maintenance.
 
-Ollama · n8n · Docker · Automation
+JavaScript · Supabase · Gmail API
 
-<br/>
-<a href="https://github.com/damnsunnyy/ApplyDesk"><img src="https://img.shields.io/badge/Repository-7C3AED?style=flat-square&logo=github&logoColor=white" alt="ApplyDesk repository"/></a>
+[Source](https://github.com/damnsunnyy/ApplyDesk)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [Echo](https://github.com/damnsunnyy/Echo)
+### [Stanford Dog Breed Recognition](https://github.com/damnsunnyy/stanford-dog-breed-recognition)
 
-**Local-first desktop voice assistant**
+**120-class computer-vision project**
 
-Combines Faster Whisper transcription, Ollama-powered local responses, a FastAPI event service, a live React dashboard, and an Electron desktop shell. Includes wake-word listening, local preference memory, and a small allowlisted set of desktop actions.
+EfficientNet-B0 evaluation on the official held-out test split: **82.26% top-1 accuracy** and **81.22% macro F1**.
 
-Python · FastAPI · React · Electron · Ollama
+Python · PyTorch · EfficientNet-B0
 
-<br/>
-<a href="https://github.com/damnsunnyy/Echo"><img src="https://img.shields.io/badge/Repository-7C3AED?style=flat-square&logo=github&logoColor=white" alt="Echo repository"/></a>
-<a href="https://github.com/damnsunnyy/Echo/actions/workflows/ci.yml"><img src="https://github.com/damnsunnyy/Echo/actions/workflows/ci.yml/badge.svg?branch=main" alt="Echo CI"/></a>
+[Source](https://github.com/damnsunnyy/stanford-dog-breed-recognition)
 
 </td>
 <td width="50%" valign="top">
 
-### [RoadTrip](https://github.com/damnsunnyy/RoadTrip)
+### [Echo](https://github.com/damnsunnyy/Echo)
 
-**SwiftUI motorcycle group-ride prototype**
+**Local voice-assistant prototype**
 
-A small iOS app for creating rides, sharing six-character invite codes, managing a six-rider roster, and viewing consent-based location updates through Firestore and MapKit.
+Speech recognition, Ollama-powered responses, FastAPI events, a React dashboard, and an Electron desktop shell.
 
-SwiftUI · Firebase Firestore · Core Location · MapKit
+Python · FastAPI · React · Electron
 
-<br/>
-<a href="https://github.com/damnsunnyy/RoadTrip"><img src="https://img.shields.io/badge/Repository-7C3AED?style=flat-square&logo=github&logoColor=white" alt="RoadTrip repository"/></a>
-<a href="https://github.com/damnsunnyy/RoadTrip/actions/workflows/ios-ci.yml"><img src="https://github.com/damnsunnyy/RoadTrip/actions/workflows/ios-ci.yml/badge.svg?branch=main" alt="RoadTrip CI"/></a>
+[Source](https://github.com/damnsunnyy/Echo)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [SiteSentry](https://github.com/damnsunnyy/SiteSentry)
+
+**Website audit and reporting tool**
+
+Python crawler that turns site checks into explainable findings and portable audit reports.
+
+Python · HTML · Automation
+
+[Source](https://github.com/damnsunnyy/SiteSentry) · [Live demo](https://damnsunnyy.github.io/SiteSentry/)
+
+</td>
+<td width="50%" valign="top">
+
+### [RunScope](https://github.com/damnsunnyy/RunScope)
+
+**GitHub Actions observability dashboard**
+
+Workflow health metrics and run-level visibility for CI activity.
+
+JavaScript · GitHub Actions · APIs
+
+[Source](https://github.com/damnsunnyy/RunScope) · [Live demo](https://damnsunnyy.github.io/RunScope/)
 
 </td>
 </tr>
 </table>
 
-<div align="center"><sub>If a project is useful to you, consider starring its repository — genuine stars help other developers discover work worth using.</sub></div>
+### More projects
 
-## Toolbox
+- [NexaCampus](https://github.com/damnsunnyy/StudentManagementSystem) — MERN student-management system with role-based access and search.
+- [DocsFlow](https://github.com/damnsunnyy/google-docs-clone) — collaborative document editor with live synchronisation.
+- [RoadTrip](https://github.com/damnsunnyy/RoadTrip) — SwiftUI group-ride prototype using Firebase and MapKit.
+- [RepoRadar](https://github.com/damnsunnyy/RepoRadar) — searchable map of public GitHub repositories.
+- [InsightX](https://github.com/Shubham01-shubh/InsightX) — collaborator project for data cleaning and analytics; [live demo](https://shubham01-shubh.github.io/InsightX/).
 
-**AI**
+Explore the full [project directory](https://damnsunnyy.github.io/Portfolio/#selected-work) and the [seven-app Local-first Studio](https://damnsunnyy.github.io/Portfolio/local-first/).
 
-<img src="https://img.shields.io/badge/ChatGPT-7C3AED?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT"/> <img src="https://img.shields.io/badge/Claude-7C3AED?style=flat-square&logo=anthropic&logoColor=white" alt="Claude"/> <img src="https://img.shields.io/badge/Copilot-7C3AED?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot"/> <img src="https://img.shields.io/badge/Cursor-7C3AED?style=flat-square&logo=cursor&logoColor=white" alt="Cursor"/> <img src="https://img.shields.io/badge/Ollama-7C3AED?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/> <img src="https://img.shields.io/badge/LangChain-7C3AED?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
-
-**Languages**
-
-<img src="https://img.shields.io/badge/JavaScript-A855F7?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"/> <img src="https://img.shields.io/badge/TypeScript-A855F7?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/Python-A855F7?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/HTML5-A855F7?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-A855F7?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
-
-**Frontend**
-
-<img src="https://img.shields.io/badge/React-7C3AED?style=flat-square&logo=react&logoColor=white" alt="React"/> <img src="https://img.shields.io/badge/Next.js-7C3AED?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/> <img src="https://img.shields.io/badge/Tailwind_CSS-7C3AED?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
-
-**Backend**
-
-<img src="https://img.shields.io/badge/Node.js-7C3AED?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/FastAPI-7C3AED?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/Express-7C3AED?style=flat-square&logo=express&logoColor=white" alt="Express"/> <img src="https://img.shields.io/badge/MongoDB-7C3AED?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
-
-**Tools**
-
-<img src="https://img.shields.io/badge/Git-A855F7?style=flat-square&logo=git&logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/GitHub-A855F7?style=flat-square&logo=github&logoColor=white" alt="GitHub"/> <img src="https://img.shields.io/badge/Docker-A855F7?style=flat-square&logo=docker&logoColor=white" alt="Docker"/> <img src="https://img.shields.io/badge/n8n-A855F7?style=flat-square&logo=n8n&logoColor=white" alt="n8n"/> <img src="https://img.shields.io/badge/VS_Code-A855F7?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code"/> <img src="https://img.shields.io/badge/Figma-A855F7?style=flat-square&logo=figma&logoColor=white" alt="Figma"/>
-
-## GitHub activity
+## Technology
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=damnsunnyy&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0B0014&title_color=E9D5FF&text_color=E9D5FF&icon_color=A855F7&border_color=7C3AED&ring_color=A855F7" height="175" alt="GitHub statistics: stars, commits, pull requests, and issues"/>
+<img src="https://skillicons.dev/icons?i=python,js,ts,java,html,css,react,nodejs,express,fastapi,django,flask,postgres,mongodb,mysql,supabase,sqlite,pytorch,sklearn,git,github,docker,vscode&perline=8" alt="Technology stack: Python, JavaScript, TypeScript, Java, React, Node.js, FastAPI, Django, databases, PyTorch, scikit-learn, Git, Docker and development tools"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=damnsunnyy&layout=compact&langs_count=8&hide_border=true&bg_color=0B0014&title_color=E9D5FF&text_color=E9D5FF&icon_color=A855F7&border_color=7C3AED" height="175" alt="Most-used programming languages"/>
+</div>
+
+## GitHub
+
+<div align="center">
+
+<a href="https://github.com/damnsunnyy?tab=achievements">
+  <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="76" alt="Quickdraw achievement"/>
+  <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-bronze.png" width="76" alt="Pull Shark Bronze achievement"/>
+</a>
+
+<sub>Verified achievements · [View all achievements](https://github.com/damnsunnyy?tab=achievements)</sub>
 
 <br/>
 
-<a href="https://github.com/damnsunnyy"><img src="https://github-readme-stats.vercel.app/api/pin/?username=damnsunnyy&repo=Echo&hide_border=true&bg_color=0B0014&title_color=E9D5FF&text_color=E9D5FF&icon_color=A855F7&border_color=7C3AED" width="49%" alt="Echo repository statistics"/></a>
-<a href="https://github.com/damnsunnyy/ApplyDesk"><img src="https://github-readme-stats.vercel.app/api/pin/?username=damnsunnyy&repo=ApplyDesk&hide_border=true&bg_color=0B0014&title_color=E9D5FF&text_color=E9D5FF&icon_color=A855F7&border_color=7C3AED" width="49%" alt="ApplyDesk repository statistics"/></a>
-
-</div>
-
-### Contribution landscape
-
-<div align="center">
-
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution calendar, generated automatically each day"/>
-
-<sub>3D contribution calendar · Automatically refreshed by GitHub Actions.</sub>
-
-<img src="https://raw.githubusercontent.com/damnsunnyy/damnsunnyy/output/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution calendar snake, generated by GitHub Actions"/>
-
-</div>
-
-## Shipping rhythm
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Build%20in%20public-Shipping%20rhythm-A855F7?style=flat-square&labelColor=0B0014" alt="Build in public"/>
-
-<br/><br/>
-
-**Consistent shipping, not bursts.**
-
-<a href="https://github.com/damnsunnyy">View the live GitHub contribution calendar and activity →</a>
+<img src="https://github-readme-stats.vercel.app/api?username=damnsunnyy&show_icons=true&hide_border=true&bg_color=0B1515&title_color=E6D3A7&text_color=DCE8E0&icon_color=79B9A5&rank_icon=github" height="165" alt="GitHub contribution and repository statistics"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=damnsunnyy&layout=compact&langs_count=8&hide_border=true&bg_color=0B1515&title_color=E6D3A7&text_color=DCE8E0" height="165" alt="Most used programming languages"/>
 
 </div>
 
@@ -184,15 +160,9 @@ SwiftUI · Firebase Firestore · Core Location · MapKit
 
 <div align="center">
 
-<a href="https://github.com/damnsunnyy"><img src="https://img.shields.io/badge/GitHub-7C3AED?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/shubham-meghani/"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://damnsunnyy.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-<a href="mailto:shubham.meghani.work@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-
-<br/><br/>
-
-*Stay curious. Build in public.*
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:7C3AED,50:A855F7,100:2A0A4A&section=footer" width="100%" alt="Purple star divider"/>
+[![GitHub](https://img.shields.io/badge/GitHub-damnsunnyy-172522?style=for-the-badge&logo=github&logoColor=white)](https://github.com/damnsunnyy)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-172522?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shubham-meghani/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-172522?style=for-the-badge&logo=googlechrome&logoColor=white)](https://damnsunnyy.github.io/Portfolio/)
+[![Email](https://img.shields.io/badge/Email-Contact-172522?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shubham.meghani.work@gmail.com)
 
 </div>
