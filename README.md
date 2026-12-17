@@ -10,7 +10,7 @@ Pune, India · MCA — Data Science & AI, MIT World Peace University (2025–202
 
 [Portfolio](https://damnsunnyy.github.io/Portfolio/) · [Résumé](https://damnsunnyy.github.io/Portfolio/assets/Shubham-Meghani-Resume-2026.pdf) · [LinkedIn](https://www.linkedin.com/in/shubham-meghani/) · [Email](mailto:shubham.meghani.work@gmail.com)
 
-<sub>Open to six-month remote internship opportunities from January 2027.</sub>
+<sub>Open to six-month internship opportunities from January 2027.</sub>
 
 [![Portfolio deployment](https://github.com/damnsunnyy/Portfolio/actions/workflows/deploy.yml/badge.svg?branch=main)](https://github.com/damnsunnyy/Portfolio/actions/workflows/deploy.yml)
 [![Local-first checks](https://github.com/damnsunnyy/Portfolio/actions/workflows/local-first-checks.yml/badge.svg?branch=main)](https://github.com/damnsunnyy/Portfolio/actions/workflows/local-first-checks.yml)
@@ -29,7 +29,7 @@ I build practical software across full-stack web development, applied machine le
 - **Applied ML:** Python, scikit-learn, PyTorch, data preparation, leakage-safe preprocessing, cross-validation, and model evaluation.
 - **Product quality:** responsive interfaces, accessible interactions, clear documentation, automated checks, and dependable user workflows.
 
-Currently completing an MCA in Data Science & AI at MIT World Peace University. Previously completed a BCA at LNCT Group of Colleges. I also have two months of web-design internship experience at Poho, working on WordPress customisation, responsive layouts, and client-requested UI fixes.
+Currently completing an MCA in Data Science & AI at MIT World Peace University. Previously completed BCA in Artificial Intelligence and Data Analytics at LNCT Group of Colleges. I also have two months of web-design internship experience at Poho, working on WordPress customisation, responsive layouts, and client-requested UI fixes.
 
 ## Selected work
 
