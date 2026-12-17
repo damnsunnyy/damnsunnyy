@@ -4,7 +4,7 @@
 
 <h1>Shubham Meghani</h1>
 
-**Full-Stack Developer · Applied ML · Product-minded Engineer**
+**Applied ML · Data Intelligence · Full-Stack Engineering**
 
 Pune, India · MCA — Data Science & AI, MIT World Peace University (2025–2027)
 
@@ -32,6 +32,39 @@ I build practical software across full-stack web development, applied machine le
 Currently completing an MCA in Data Science & AI at MIT World Peace University. Previously completed a BCA at LNCT Group of Colleges. I also have two months of web-design internship experience at Poho, working on WordPress customisation, responsive layouts, and client-requested UI fixes.
 
 ## Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [CivicSignal](https://damnsunnyy.github.io/Portfolio/labs/civicsignal/)
+
+**Civic operations intelligence**
+
+A local-first civic report workbench combining six-class Naive Bayes classification, duplicate-candidate discovery, explainable priority scoring, spatial analysis, and CSV workflows.
+
+JavaScript · Applied ML · Geospatial analysis
+
+[Live application](https://damnsunnyy.github.io/Portfolio/labs/civicsignal/) · [Source + tests](https://github.com/damnsunnyy/Portfolio/tree/main/labs/civicsignal)
+
+</td>
+<td width="50%" valign="top">
+
+### [GridWatch](https://damnsunnyy.github.io/Portfolio/labs/gridwatch/)
+
+**Energy telemetry intelligence**
+
+A time-series analytics lab with hour-of-day seasonal baselines, robust anomaly detection, excess-load estimates, and a 24-hour outlook.
+
+JavaScript · Robust statistics · Forecasting
+
+[Live application](https://damnsunnyy.github.io/Portfolio/labs/gridwatch/) · [Source + tests](https://github.com/damnsunnyy/Portfolio/tree/main/labs/gridwatch)
+
+</td>
+</tr>
+</table>
+
+### Established work
 
 <table>
 <tr>
@@ -134,7 +167,7 @@ Explore the full [project directory](https://damnsunnyy.github.io/Portfolio/#sel
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,java,html,css,react,nodejs,express,fastapi,django,postgres,mongodb,mysql,supabase,sqlite,pytorch,sklearn,git,github,docker,vscode&perline=8" alt="Technology stack: Python, JavaScript, TypeScript, Java, React, Node.js, FastAPI, Django, databases, PyTorch, scikit-learn, Git, Docker and development tools"/>
+<img src="https://skillicons.dev/icons?i=python,js,java,html,css,react,nodejs,express,fastapi,django,postgres,mongodb,mysql,supabase,sqlite,pytorch,sklearn,git,github,docker,vscode&perline=8" alt="Technology stack: Python, JavaScript, Java, HTML, CSS, React, Node.js, Express, FastAPI, Django, PostgreSQL, MongoDB, MySQL, Supabase, SQLite, PyTorch, scikit-learn, Git, GitHub, Docker and VS Code"/>
 
 </div>
 
