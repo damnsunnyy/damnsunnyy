@@ -10,7 +10,7 @@ Pune, India · MCA, Data Science & AI — MIT World Peace University (2025–202
 
 [Portfolio](https://damnsunnyy.github.io/Portfolio/) · [Résumé](https://damnsunnyy.github.io/Portfolio/assets/Shubham-Meghani-Resume-2026.pdf) · [LinkedIn](https://www.linkedin.com/in/shubham-meghani/) · [Email](mailto:shubham.meghani.work@gmail.com)
 
-<sub>Available for a six-month remote internship from January 2027.</sub>
+<sub>Available for internship from January 2027.</sub>
 
 [![Portfolio deploy](https://github.com/damnsunnyy/Portfolio/actions/workflows/deploy.yml/badge.svg?branch=main)](https://github.com/damnsunnyy/Portfolio/actions/workflows/deploy.yml)
 [![Runtime checks](https://github.com/damnsunnyy/Portfolio/actions/workflows/portfolio-checks.yml/badge.svg?branch=main)](https://github.com/damnsunnyy/Portfolio/actions/workflows/portfolio-checks.yml)
