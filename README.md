@@ -1,128 +1,196 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" width="100%" alt="Shubham Meghani — isometric engineering studio"/>
+<img src="./assets/profile-banner.svg" width="100%" alt="Shubham Meghani — engineering studio"/>
 
-<h1>Shubham Meghani</h1>
+# Shubham Meghani
 
-**Applied Machine Learning · Data Products · Full-Stack Engineering**
+### Applied Machine Learning · Data Products · Full-Stack Engineering
 
-Pune, India · MCA, Data Science & AI — MIT World Peace University (2025–2027)
+Pune, India · MCA, Data Science & AI · MIT World Peace University (2025–2027)
 
-[Portfolio](https://damnsunnyy.github.io/Portfolio/) · [Résumé](https://damnsunnyy.github.io/Portfolio/assets/Shubham-Meghani-Resume-2026.pdf) · [LinkedIn](https://www.linkedin.com/in/shubham-meghani/) · [Email](mailto:shubham.meghani.work@gmail.com)
+[GitHub](https://github.com/damnsunnyy) · [Résumé](https://damnsunnyy.github.io/Portfolio/assets/Shubham-Meghani-Resume-2026.pdf) · [LinkedIn](https://www.linkedin.com/in/shubham-meghani/) · [Email](mailto:shubham.meghani.work@gmail.com)
 
-<sub>Available for internship from January 2027.</sub>
+**Open to remote internships from January 2027**
+
+[![Profile views](https://komarev.com/ghpvc/?username=damnsunnyy&style=flat&color=172522)](https://github.com/damnsunnyy)
+[![Followers](https://img.shields.io/github/followers/damnsunnyy?style=flat&logo=github&label=Followers)](https://github.com/damnsunnyy?tab=followers)
+[![Stars](https://img.shields.io/github/stars/damnsunnyy?style=flat&logo=github&label=Stars)](https://github.com/damnsunnyy?tab=repositories)
 
 [![Portfolio deploy](https://github.com/damnsunnyy/Portfolio/actions/workflows/deploy.yml/badge.svg?branch=main)](https://github.com/damnsunnyy/Portfolio/actions/workflows/deploy.yml)
-[![Runtime checks](https://github.com/damnsunnyy/Portfolio/actions/workflows/portfolio-checks.yml/badge.svg?branch=main)](https://github.com/damnsunnyy/Portfolio/actions/workflows/portfolio-checks.yml)
-[![Local-first checks](https://github.com/damnsunnyy/Portfolio/actions/workflows/local-first-checks.yml/badge.svg?branch=main)](https://github.com/damnsunnyy/Portfolio/actions/workflows/local-first-checks.yml)
+[![ModelBench CI](https://github.com/damnsunnyy/ModelBench/actions/workflows/python-quality.yml/badge.svg?branch=main)](https://github.com/damnsunnyy/ModelBench/actions/workflows/python-quality.yml)
+[![Echo CI](https://github.com/damnsunnyy/Echo/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/damnsunnyy/Echo/actions/workflows/ci.yml)
+[![RunScope CI](https://github.com/damnsunnyy/RunScope/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/damnsunnyy/RunScope/actions/workflows/ci.yml)
 
 </div>
 
 ---
 
-## What I build
+## Engineering focus
 
-I’m an MCA student focused on **Data Science and AI**, with a practical interest in building complete products—not just model demos. My work spans data preparation and evaluation, API-backed applications, automation, and interfaces that make complex workflows easier to use.
+I build complete, testable software systems: from data preparation and model evaluation to APIs, interfaces, automation, and deployable tools. My current focus is **applied ML, practical AI systems, and product-minded full-stack engineering**.
 
-- **Applied ML:** Python, scikit-learn, PyTorch, leakage-aware preprocessing, cross-validation, model evaluation, and computer vision.
-- **Product engineering:** JavaScript, React, Node.js, Express, FastAPI, REST APIs, authentication, and persistence.
-- **Data systems:** SQL, PostgreSQL, MongoDB, Supabase, analytics, and reproducible workflows.
-- **Engineering practice:** automated tests, responsive UX, accessibility, documentation, and performance-conscious implementation.
+| Area | What I work with |
+|---|---|
+| Applied ML & vision | Python, scikit-learn, PyTorch, feature engineering, leakage-safe pipelines, cross-validation, EfficientNet |
+| AI & local-first systems | FastAPI, Ollama, speech pipelines, retrieval, local inference, privacy-conscious workflows |
+| Product engineering | JavaScript, React, Node.js, Express, REST APIs, authentication, browser extensions |
+| Data & persistence | SQL, PostgreSQL, MongoDB, Supabase, data analysis and reproducible evaluation |
+| Engineering practice | GitHub Actions, automated tests, debugging, documentation, responsive and accessible UI |
 
-Previously: **Web Design Intern at Poho** — two months working on WordPress customisation, responsive layouts, frontend fixes, and client requirements.
+Previously: **Web Design Intern at Poho** — WordPress customisation, responsive layouts, frontend fixes, and client-driven implementation.
 
-## Selected projects
+---
+
+## Selected work
+
+A mix of browser-based tools, developer utilities, ML experiments, and full-stack products. Live links below are the demos documented by each project's repository; projects requiring local hardware, models, credentials, or backend services are labelled accordingly.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [CivicSignal ↗](https://damnsunnyy.github.io/Portfolio/labs/civicsignal/)
+### [ModelBench](https://github.com/damnsunnyy/ModelBench)
 
-**Civic operations intelligence**
+**Reproducible tabular ML workbench**
 
-A browser-local case workbench with six-class text classification, duplicate-candidate discovery, explainable priority scoring, spatial analysis, bulk status actions, assignment, notes, and CSV export.
+Leakage-safe preprocessing, model comparison, cross-validation, and portable evaluation reports. Includes a browser lab for quick classification and regression experiments.
 
-<sub>JavaScript · Applied ML · Geospatial analysis</sub>
+**Python · scikit-learn · Pandas**
 
-[Open app](https://damnsunnyy.github.io/Portfolio/labs/civicsignal/) · [Source & tests](https://github.com/damnsunnyy/Portfolio/tree/main/labs/civicsignal)
-
-</td>
-<td width="50%" valign="top">
-
-### [GridWatch ↗](https://damnsunnyy.github.io/Portfolio/labs/gridwatch/)
-
-**Energy telemetry intelligence**
-
-A time-series analysis workbench with multi-meter segmentation, unit normalisation, robust anomaly detection, seasonal baselines, interval inspection, and an efficiency scenario planner.
-
-<sub>JavaScript · Time series · Robust statistics</sub>
-
-[Open app](https://damnsunnyy.github.io/Portfolio/labs/gridwatch/) · [Source & tests](https://github.com/damnsunnyy/Portfolio/tree/main/labs/gridwatch)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [ModelBench ↗](https://github.com/damnsunnyy/ModelBench)
-
-**Local-first tabular ML workbench**
-
-Leakage-safe preprocessing, model comparison, cross-validation, and portable evaluation reports using Macro F1 / R².
-
-<sub>Python · scikit-learn · Pandas</sub>
-
-[Repository](https://github.com/damnsunnyy/ModelBench)
+[↗ Live demo](https://damnsunnyy.github.io/ModelBench/) · [Source](https://github.com/damnsunnyy/ModelBench)
 
 </td>
 <td width="50%" valign="top">
 
-### [ApplyDesk ↗](https://github.com/damnsunnyy/ApplyDesk)
+### [SiteSentry](https://github.com/damnsunnyy/SiteSentry)
 
-**Job search and application workspace**
+**Explainable website quality scanner**
 
-Role discovery, account-scoped application tracking, résumé preparation, browser-assisted autofill, and optional Gmail workflow integration.
+Audits HTML for accessibility and discoverability signals, explains findings by rule, and exports self-contained reports.
 
-<sub>JavaScript · Supabase · Gmail API</sub>
+**Python · HTML · Accessibility · SEO**
 
-[Repository](https://github.com/damnsunnyy/ApplyDesk)
+[↗ Live demo](https://damnsunnyy.github.io/SiteSentry/) · [Source](https://github.com/damnsunnyy/SiteSentry)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [Stanford Dog Breed Recognition ↗](https://github.com/damnsunnyy/stanford-dog-breed-recognition)
+### [RepoRadar](https://github.com/damnsunnyy/RepoRadar)
 
-**120-class computer vision**
+**Interactive GitHub profile explorer**
 
-EfficientNet-B0 evaluation on the held-out test split: **82.26% top-1 accuracy** and **81.22% macro F1**.
+Turns public repositories into a searchable visual map with language mix, filters, activity sorting, and a star constellation.
 
-<sub>Python · PyTorch · EfficientNet-B0</sub>
+**JavaScript · GitHub REST API · Data visualisation**
 
-[Repository](https://github.com/damnsunnyy/stanford-dog-breed-recognition)
+[↗ Live demo](https://damnsunnyy.github.io/RepoRadar/) · [Source](https://github.com/damnsunnyy/RepoRadar)
 
 </td>
 <td width="50%" valign="top">
 
-### [Echo ↗](https://github.com/damnsunnyy/Echo)
+### [RunScope](https://github.com/damnsunnyy/RunScope)
+
+**GitHub Actions reliability dashboard**
+
+Analyses workflow history with success rate, median duration, failure patterns, per-workflow breakdowns, and JSON export.
+
+**JavaScript · GitHub Actions API · CI/CD**
+
+[↗ Live demo](https://damnsunnyy.github.io/RunScope/) · [Source](https://github.com/damnsunnyy/RunScope)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [DocsFlow](https://github.com/damnsunnyy/google-docs-clone)
+
+**Local-first writing workspace**
+
+A browser-based rich-text editor with document management, autosave, search, import, export, and theme support. Documents stay in browser storage.
+
+**React · Vite · JavaScript**
+
+[↗ Live demo](https://damnsunnyy.github.io/google-docs-clone/) · [Source](https://github.com/damnsunnyy/google-docs-clone)
+
+</td>
+<td width="50%" valign="top">
+
+### [Attendance Desk](https://github.com/damnsunnyy/Attendance-Desk)
+
+**Attendance and leave management workspace**
+
+A full-stack role-based attendance and leave workflow with PostgreSQL, audit history, reports, and a sample-data frontend demo.
+
+**React · Express · PostgreSQL**
+
+[↗ Demo (sample data)](https://damnsunnyy.github.io/Attendance-Desk/) · [Source](https://github.com/damnsunnyy/Attendance-Desk)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Stanford Dog Breed Recognition](https://github.com/damnsunnyy/stanford-dog-breed-recognition)
+
+**120-class fine-grained computer vision**
+
+EfficientNet-B0 reached **82.26% top-1 accuracy** and **81.22% macro F1** on the official held-out test partition. Reproducible training and prediction scripts included.
+
+**Python · PyTorch · EfficientNet-B0**
+
+[Source & experiment](https://github.com/damnsunnyy/stanford-dog-breed-recognition)
+
+</td>
+<td width="50%" valign="top">
+
+### [ApplyDesk](https://github.com/damnsunnyy/ApplyDesk)
+
+**Job discovery and application workspace**
+
+Account-scoped application tracking, role discovery, résumé profiles, browser-assisted autofill, and optional Gmail workflow integration.
+
+**JavaScript · Supabase · Gmail API**
+
+[Source](https://github.com/damnsunnyy/ApplyDesk) · [Setup guide](https://github.com/damnsunnyy/ApplyDesk/tree/main/browser-helper)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Echo](https://github.com/damnsunnyy/Echo)
 
 **Local voice assistant prototype**
 
-Speech recognition, Ollama-powered responses, FastAPI events, a React dashboard, and an Electron desktop shell.
+Speech transcription, local Ollama responses, FastAPI events, a React dashboard, and an Electron desktop shell. Requires local models and microphone access.
 
-<sub>Python · FastAPI · React · Electron</sub>
+**Python · FastAPI · React · Electron**
 
-[Repository](https://github.com/damnsunnyy/Echo)
+[Source](https://github.com/damnsunnyy/Echo)
+
+</td>
+<td width="50%" valign="top">
+
+### [NexaCampus](https://github.com/damnsunnyy/StudentManagementSystem)
+
+**MERN student and curriculum management**
+
+Role-based access, enrollment workflows, nested curriculum management, validation, and exportable reports.
+
+**React · Node.js · Express · MongoDB**
+
+[Source](https://github.com/damnsunnyy/StudentManagementSystem)
 
 </td>
 </tr>
 </table>
 
-**More engineering:** [SiteSentry](https://github.com/damnsunnyy/SiteSentry) · [RunScope](https://github.com/damnsunnyy/RunScope) · [NexaCampus](https://github.com/damnsunnyy/StudentManagementSystem) · [DocsFlow](https://github.com/damnsunnyy/google-docs-clone) · [RoadTrip](https://github.com/damnsunnyy/RoadTrip) · [RepoRadar](https://github.com/damnsunnyy/RepoRadar) · [InsightX](https://github.com/Shubham01-shubh/InsightX)
+**More projects:** [RoadTrip](https://github.com/damnsunnyy/RoadTrip) · [HTML DOM Visualizer](https://github.com/damnsunnyy/HTML-DOM-Visualizer) · [Resume ATS](https://github.com/damnsunnyy/resume_ats) · [TODO App](https://github.com/damnsunnyy/TODO-APP)
 
-Browse the [complete portfolio](https://damnsunnyy.github.io/Portfolio/) for project details, demos, and the Local-first Studio.
+---
 
 ## Technology
 
@@ -131,6 +199,8 @@ Browse the [complete portfolio](https://damnsunnyy.github.io/Portfolio/) for pro
 <img src="https://skillicons.dev/icons?i=python,js,java,react,nodejs,express,fastapi,django,postgres,mongodb,mysql,supabase,sqlite,pytorch,git,github,docker,vscode&perline=9" alt="Python, JavaScript, Java, React, Node.js, Express, FastAPI, Django, PostgreSQL, MongoDB, MySQL, Supabase, SQLite, PyTorch, Git, GitHub, Docker and VS Code"/>
 
 </div>
+
+---
 
 ## GitHub activity
 
@@ -149,7 +219,9 @@ Browse the [complete portfolio](https://damnsunnyy.github.io/Portfolio/) for pro
 
 </div>
 
-<sub>Live cards are generated by third-party GitHub stats services and may occasionally be rate-limited. Language percentages describe repository contents, not a measure of proficiency.</sub>
+<sub>Statistics and activity graphs are generated by third-party services and may be rate-limited. Language percentages describe repository contents, not proficiency. GitHub achievements are awarded by GitHub based on qualifying activity; they cannot be assigned through profile markup.</sub>
+
+---
 
 ## Connect
 
