@@ -172,19 +172,6 @@ Speech transcription, local Ollama responses, FastAPI events, a React dashboard,
 [Source](https://github.com/damnsunnyy/Echo)
 
 </td>
-<td width="50%" valign="top">
-
-### [ModelFabric](https://github.com/damnsunnyy/Echo/tree/main/model-fabric)
-
-**Local multi-model Ollama ensemble**
-
-Runs local models in parallel, compares outputs, selects the fastest response, or synthesizes answers through a judge model.
-
-**Python · AsyncIO · Ollama API**
-
-[Source & setup](https://github.com/damnsunnyy/Echo/tree/main/model-fabric)
-
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
